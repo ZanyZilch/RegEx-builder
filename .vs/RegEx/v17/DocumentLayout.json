@@ -1,0 +1,326 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\views\\builderwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|solutionrelative:views\\builderwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\views\\builderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|solutionrelative:views\\builderwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|c:\\users\\surface\\documents\\enginia\\regex\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\views\\inputdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|solutionrelative:views\\inputdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\helpers\\richtextboxhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|solutionrelative:helpers\\richtextboxhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\helpers\\regexhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|solutionrelative:helpers\\regexhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|c:\\users\\surface\\documents\\enginia\\regex\\parsing\\regexparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|solutionrelative:parsing\\regexparser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|c:\\users\\surface\\documents\\enginia\\regex\\models\\ast\\groupnode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|solutionrelative:models\\ast\\groupnode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|c:\\users\\surface\\documents\\enginia\\regex\\parsing\\regexastbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|solutionrelative:parsing\\regexastbuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\models\\regexpatternitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|solutionrelative:models\\regexpatternitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\models\\regexpreset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|solutionrelative:models\\regexpreset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|c:\\users\\surface\\documents\\enginia\\regex\\parsing\\regextokenizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|solutionrelative:parsing\\regextokenizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|c:\\users\\surface\\documents\\enginia\\regex\\models\\ast\\rawregexnode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|solutionrelative:models\\ast\\rawregexnode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|c:\\users\\surface\\documents\\enginia\\regex\\models\\ast\\regexnode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|solutionrelative:models\\ast\\regexnode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\views\\inputdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|solutionrelative:views\\inputdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\views\\rangeinputdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|solutionrelative:views\\rangeinputdialog.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\views\\rangeinputdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BAFE91C0-9545-4557-B106-29E1F8E6E783}|RegEx.csproj|solutionrelative:views\\rangeinputdialog.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 268,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BuilderWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Views\\BuilderWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\BuilderWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Views\\BuilderWindow.xaml.cs",
+              "RelativeToolTip": "Views\\BuilderWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T18:49:54.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BuilderWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Views\\BuilderWindow.xaml",
+              "RelativeDocumentMoniker": "Views\\BuilderWindow.xaml",
+              "ToolTip": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Views\\BuilderWindow.xaml",
+              "RelativeToolTip": "Views\\BuilderWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-18T18:14:09.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RichTextBoxHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Helpers\\RichTextBoxHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\RichTextBoxHelper.cs",
+              "ToolTip": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Helpers\\RichTextBoxHelper.cs",
+              "RelativeToolTip": "Helpers\\RichTextBoxHelper.cs",
+              "ViewState": "AgIAAAkBAAAAAAAAAAAnwB0BAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T13:41:19.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-16T15:14:21.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAowBQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T15:14:19.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InputDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Views\\InputDialog.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\InputDialog.xaml.cs",
+              "ToolTip": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Views\\InputDialog.xaml.cs",
+              "RelativeToolTip": "Views\\InputDialog.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T11:35:16.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GroupNode.cs",
+              "DocumentMoniker": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Models\\Ast\\GroupNode.cs",
+              "RelativeDocumentMoniker": "Models\\Ast\\GroupNode.cs",
+              "ToolTip": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Models\\Ast\\GroupNode.cs",
+              "RelativeToolTip": "Models\\Ast\\GroupNode.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAswAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T19:11:30.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegexHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Helpers\\RegexHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\RegexHelper.cs",
+              "ToolTip": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Helpers\\RegexHelper.cs",
+              "RelativeToolTip": "Helpers\\RegexHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T10:42:54.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegexPatternItem.cs",
+              "DocumentMoniker": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Models\\RegexPatternItem.cs",
+              "RelativeDocumentMoniker": "Models\\RegexPatternItem.cs",
+              "ToolTip": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Models\\RegexPatternItem.cs",
+              "RelativeToolTip": "Models\\RegexPatternItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T17:34:52.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegexPreset.cs",
+              "DocumentMoniker": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Models\\RegexPreset.cs",
+              "RelativeDocumentMoniker": "Models\\RegexPreset.cs",
+              "ToolTip": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Models\\RegexPreset.cs",
+              "RelativeToolTip": "Models\\RegexPreset.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T00:57:08.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegexParser.cs",
+              "DocumentMoniker": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Parsing\\RegexParser.cs",
+              "RelativeDocumentMoniker": "Parsing\\RegexParser.cs",
+              "ToolTip": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Parsing\\RegexParser.cs",
+              "RelativeToolTip": "Parsing\\RegexParser.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T13:14:15.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegexAstBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Parsing\\RegexAstBuilder.cs",
+              "RelativeDocumentMoniker": "Parsing\\RegexAstBuilder.cs",
+              "ToolTip": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Parsing\\RegexAstBuilder.cs",
+              "RelativeToolTip": "Parsing\\RegexAstBuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T22:18:48.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RegexTokenizer.cs",
+              "DocumentMoniker": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Parsing\\RegexTokenizer.cs",
+              "RelativeDocumentMoniker": "Parsing\\RegexTokenizer.cs",
+              "ToolTip": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Parsing\\RegexTokenizer.cs",
+              "RelativeToolTip": "Parsing\\RegexTokenizer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T22:20:58.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RawRegexNode.cs",
+              "DocumentMoniker": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Models\\Ast\\RawRegexNode.cs",
+              "RelativeDocumentMoniker": "Models\\Ast\\RawRegexNode.cs",
+              "ToolTip": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Models\\Ast\\RawRegexNode.cs",
+              "RelativeToolTip": "Models\\Ast\\RawRegexNode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T19:33:53.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RegexNode.cs",
+              "DocumentMoniker": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Models\\Ast\\RegexNode.cs",
+              "RelativeDocumentMoniker": "Models\\Ast\\RegexNode.cs",
+              "ToolTip": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Models\\Ast\\RegexNode.cs",
+              "RelativeToolTip": "Models\\Ast\\RegexNode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T19:10:31.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "InputDialog.xaml",
+              "DocumentMoniker": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Views\\InputDialog.xaml",
+              "RelativeDocumentMoniker": "Views\\InputDialog.xaml",
+              "ToolTip": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Views\\InputDialog.xaml",
+              "RelativeToolTip": "Views\\InputDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-19T11:34:58.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RangeInputDialog.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Views\\RangeInputDialog.xaml.cs",
+              "RelativeDocumentMoniker": "Views\\RangeInputDialog.xaml.cs",
+              "ToolTip": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Views\\RangeInputDialog.xaml.cs",
+              "RelativeToolTip": "Views\\RangeInputDialog.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAowCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T20:10:48.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RangeInputDialog.xaml",
+              "DocumentMoniker": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Views\\RangeInputDialog.xaml",
+              "RelativeDocumentMoniker": "Views\\RangeInputDialog.xaml",
+              "ToolTip": "C:\\Users\\Surface\\Documents\\Enginia\\RegEx\\Views\\RangeInputDialog.xaml",
+              "RelativeToolTip": "Views\\RangeInputDialog.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-18T20:08:45.749Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
